@@ -800,7 +800,7 @@
     "lodash": "catalog:",
     "lucide-react": "*",
     "mdast": "^3.0.0",
-    "mermaid": "^11.12.1",
+    "mermaid": "^11.16.1",
     "monaco-editor": "*",
     "next-themes": "*",
     "openai": "^4.75.1",
